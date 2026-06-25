@@ -1,0 +1,65 @@
+{
+  "title": "Cú hích nguồn cung: 2,59 triệu m2 đất sắp ra thị trường",
+  "angle": "CO_HOI",
+  "mainThesis": "Nguồn cung lớn mở ra cơ hội, nhưng chỉ cho ai đọc đúng thời điểm.",
+  "dataHeadline": "2,59 triệu m2 quỹ đất dự kiến đấu giá trong năm.",
+  "heroStat": "2,59 triệu m2",
+  "heroStatLabel": "QUỸ ĐẤT",
+  "totalDuration": 30,
+  "suggestedHashtags": ["#GocNhinDaChieu"],
+  "keywords": ["quỹ đất", "đấu giá"],
+  "segments": [
+    {
+      "type": "hook",
+      "durationSeconds": 10,
+      "narration": "Một lượng đất khổng lồ sắp được tung ra, và điều này có thể định hình lại mặt bằng giá của cả khu vực.",
+      "keyNumber": "2,59 triệu m2",
+      "keyLabel": "QUỸ ĐẤT SẮP RA",
+      "chartType": "comparison_table",
+      "visualDsl": {
+        "layout": "equation",
+        "conclusion": "Nguồn cung lớn luôn đi kèm cơ hội và biến động.",
+        "items": [
+          { "id": "item-1", "label": "NGUỒN CUNG ↔ GIÁ", "tone": "neutral", "primitive": "comparison" },
+          { "id": "item-2", "label": "QUỸ ĐẤT", "value": "2,59 triệu m2", "tone": "positive", "primitive": "big_number" },
+          { "id": "item-3", "label": "Trong năm nay", "tone": "neutral", "primitive": "popup" }
+        ],
+        "revealOrder": ["item-1", "item-2", "item-3"]
+      }
+    },
+    {
+      "type": "impact",
+      "durationSeconds": 10,
+      "narration": "Hệ quả là áp lực cạnh tranh tăng, nhưng cũng là cơ hội cho người mua thực.",
+      "keyNumber": "2,59 triệu m2",
+      "keyLabel": "QUỸ ĐẤT",
+      "chartType": "big_number",
+      "visualDsl": {
+        "layout": "statement",
+        "conclusion": "Cú hích nguồn cung lớn sắp thay đổi cục diện thị trường.",
+        "items": [
+          { "id": "item-1", "label": "QUỸ ĐẤT", "value": "2,59 triệu m2", "tone": "positive", "primitive": "big_number" }
+        ],
+        "revealOrder": ["item-1"]
+      }
+    },
+    {
+      "type": "cta",
+      "durationSeconds": 8,
+      "narration": "Theo dõi Góc Nhìn Đa Chiều để cập nhật.",
+      "keyNumber": "THEO DÕI",
+      "keyLabel": "GÓC NHÌN ĐA CHIỀU",
+      "chartType": "none",
+      "visualDsl": {
+        "layout": "checklist",
+        "conclusion": "Theo dõi để không bỏ lỡ các phân tích tiếp theo.",
+        "items": [
+          { "id": "item-1", "label": "LIKE", "tone": "positive", "primitive": "icon" },
+          { "id": "item-2", "label": "FOLLOW", "tone": "positive", "primitive": "icon" },
+          { "id": "item-3", "label": "SHARE", "tone": "positive", "primitive": "icon" }
+        ],
+        "revealOrder": ["item-1", "item-2", "item-3"]
+      }
+    }
+  ]
+}

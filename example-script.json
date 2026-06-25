@@ -1,0 +1,355 @@
+{
+  "title": "Đấu thầu khu đô thị 11.300 tỷ ở Tân Đông Hiệp: vốn lớn, ràng buộc lớn",
+  "angle": "TRUNG_LAP",
+  "mainThesis": "Dự án Suối Cây Sao không chỉ là một khu đô thị 11.344 tỷ đồng, mà là một cuộc đấu thầu quốc tế với hàng rào tiến độ và tài chính rõ ràng cho nhà đầu tư.",
+  "dataHeadline": "TP HCM mời thầu quốc tế khu đô thị Suối Cây Sao 16 ha, tổng vốn hơn 11.344 tỷ đồng, thời hạn 50 năm, bảo lãnh dự thầu 114 tỷ, đóng mở thầu 13/8.",
+  "heroStat": "11.344 tỷ",
+  "heroStatLabel": "VỐN ĐẦU TƯ KHU ĐÔ THỊ",
+  "totalDuration": 92,
+  "suggestedHashtags": [
+    "#GocNhinDaChieu",
+    "#BatDongSan",
+    "#TPHCM",
+    "#KhuDoThi"
+  ],
+  "keywords": [
+    "khu đô thị",
+    "đấu thầu",
+    "TP HCM",
+    "Tân Đông Hiệp",
+    "bất động sản"
+  ],
+  "segments": [
+    {
+      "type": "hook",
+      "durationSeconds": 12,
+      "narration": "Con số 11.344 tỷ nghe như một dự án trong mơ. Nhưng điểm mấu chốt không nằm ở quy mô vốn của khu đô thị — mà ở loạt ràng buộc tiến độ và tài chính buộc nhà đầu tư phải cam kết ngay từ đầu, bởi đây là cuộc mời thầu quốc tế.",
+      "keyNumber": "11.344 tỷ",
+      "keyLabel": "VỐN ĐẦU TƯ KHU ĐÔ THỊ",
+      "visualNote": "comparison: VỐN LỚN ↔ RÀNG BUỘC | big_number: 16 ha | popup: ĐẤU THẦU QUỐC TẾ",
+      "chartType": "comparison_table",
+      "visualDsl": {
+        "layout": "equation",
+        "conclusion": "Vốn càng lớn, hàng rào tiến độ và tài chính càng chặt.",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "VỐN LỚN ↔ RÀNG BUỘC",
+            "tone": "neutral",
+            "primitive": "comparison",
+            "voiceCue": "Khi nói '11.344 tỷ'"
+          },
+          {
+            "id": "item-2",
+            "label": "QUY MÔ DỰ ÁN",
+            "value": "16 ha",
+            "tone": "warning",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói 'khu đô thị'"
+          },
+          {
+            "id": "item-3",
+            "label": "ĐẤU THẦU QUỐC TẾ",
+            "tone": "warning",
+            "primitive": "popup",
+            "voiceCue": "Khi nói 'mời thầu quốc tế'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      }
+    },
+    {
+      "type": "context",
+      "durationSeconds": 11,
+      "narration": "Nhiều người sẽ nghĩ ngay đến phân lô bán nền. Thực chất, đây là một khu đô thị chức năng xoay quanh giáo dục, văn hóa và thể thao — bài toán vận hành khác hẳn nhà ở thương mại.",
+      "visualNote": "orbit: KHU ĐÔ THỊ quanh GIÁO DỤC - VĂN HÓA - THỂ THAO",
+      "chartType": "flow_diagram",
+      "visualDsl": {
+        "layout": "orbit",
+        "conclusion": "Bản chất là khu đô thị chức năng, không phải dự án phân lô bán nền.",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "KHU ĐÔ THỊ SUỐI CÂY SAO",
+            "tone": "neutral",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'khu đô thị'"
+          },
+          {
+            "id": "item-2",
+            "label": "GIÁO DỤC",
+            "tone": "neutral",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'giáo dục'"
+          },
+          {
+            "id": "item-3",
+            "label": "VĂN HÓA",
+            "tone": "neutral",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'văn hóa'"
+          },
+          {
+            "id": "item-4",
+            "label": "THỂ THAO",
+            "tone": "neutral",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'thể thao'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4"
+        ]
+      }
+    },
+    {
+      "type": "facts",
+      "durationSeconds": 13,
+      "narration": "Đặt cạnh hai khu đô thị lân cận đang cùng tìm nhà đầu tư, quy mô vốn của Suối Cây Sao thực ra là nhỏ nhất trong ba dự án ở cửa ngõ phía đông.",
+      "visualNote": "bar_chart: vốn 3 khu đô thị",
+      "chartType": "bar_chart",
+      "visualDsl": {
+        "layout": "bars",
+        "conclusion": "Suối Cây Sao là dự án vốn thấp nhất trong cụm ba khu đô thị.",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "SUỐI CÂY SAO · 16 HA",
+            "value": "11.344 tỷ",
+            "tone": "neutral",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói 'Suối Cây Sao'"
+          },
+          {
+            "id": "item-2",
+            "label": "KĐT SỐ 4 · 12,5 HA",
+            "value": "25.400 tỷ",
+            "tone": "warning",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói 'lân cận'"
+          },
+          {
+            "id": "item-3",
+            "label": "TÂN BÌNH · 32,5 HA",
+            "value": "27.600 tỷ",
+            "tone": "warning",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói 'cùng tìm nhà đầu tư'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      }
+    },
+    {
+      "type": "mechanism",
+      "durationSeconds": 12,
+      "narration": "Đáng chú ý là cách dòng vốn bị khóa theo tiến độ: 24 tháng cho giải phóng mặt bằng, sau đó mới chấp thuận nhà đầu tư, rồi 5 năm xây dựng trước khi đưa vào khai thác — tức tiền nằm im rất lâu trước khi sinh lời.",
+      "visualNote": "flow: GPMB → CHẤP THUẬN → XÂY DỰNG → KHAI THÁC",
+      "chartType": "flow_diagram",
+      "visualDsl": {
+        "layout": "process",
+        "conclusion": "Mỗi bước là một mốc tiến độ ràng buộc nhà đầu tư.",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "GPMB + CHUẨN BỊ",
+            "value": "24 tháng",
+            "tone": "neutral",
+            "primitive": "flow",
+            "voiceCue": "Khi nói 'giải phóng mặt bằng'"
+          },
+          {
+            "id": "item-2",
+            "label": "CHẤP THUẬN NĐT",
+            "tone": "neutral",
+            "primitive": "flow",
+            "voiceCue": "Khi nói 'chấp thuận nhà đầu tư'"
+          },
+          {
+            "id": "item-3",
+            "label": "XÂY DỰNG",
+            "value": "5 năm",
+            "tone": "warning",
+            "primitive": "flow",
+            "voiceCue": "Khi nói '5 năm xây dựng'"
+          },
+          {
+            "id": "item-4",
+            "label": "ĐƯA VÀO KHAI THÁC",
+            "tone": "positive",
+            "primitive": "flow",
+            "voiceCue": "Khi nói 'đưa vào khai thác'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4"
+        ]
+      }
+    },
+    {
+      "type": "impact",
+      "durationSeconds": 11,
+      "narration": "Điều này có nghĩa là cửa ngõ đông bắc thành phố sắp đón thêm một nguồn cung đô thị mới, ăn theo trục huyết mạch như Quốc lộ 13 và Vành đai 3 — yếu tố có thể định giá lại cả khu vực.",
+      "visualNote": "statement: nguồn cung đô thị mới cửa ngõ Đông Bắc",
+      "chartType": "big_number",
+      "visualDsl": {
+        "layout": "statement",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "NGUỒN CUNG ĐÔ THỊ MỚI Ở CỬA NGÕ ĐÔNG BẮC TP HCM",
+            "value": "16 ha",
+            "tone": "positive",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói 'nguồn cung đô thị mới'"
+          }
+        ],
+        "revealOrder": [
+          "item-1"
+        ]
+      }
+    },
+    {
+      "type": "risk",
+      "durationSeconds": 12,
+      "narration": "Nhưng đây là sân chơi có rào chắn. Bên cạnh quỹ đất và hạ tầng kết nối thuận lợi, nhà đầu tư phải vượt qua bảo lãnh dự thầu và áp lực tiến độ ngay từ đầu.",
+      "visualNote": "boundary: ĐƯỢC vs RÀNG BUỘC",
+      "chartType": "split_screen",
+      "visualDsl": {
+        "layout": "boundary",
+        "conclusion": "Lợi thế vị trí đi kèm hàng rào tài chính và tiến độ.",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "QUỸ ĐẤT CỬA NGÕ ĐÔNG",
+            "tone": "positive",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'quỹ đất'"
+          },
+          {
+            "id": "item-2",
+            "label": "HẠ TẦNG KẾT NỐI QL13, VĐ3",
+            "tone": "positive",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'hạ tầng kết nối'"
+          },
+          {
+            "id": "item-3",
+            "label": "BẢO LÃNH DỰ THẦU",
+            "value": "114 tỷ",
+            "tone": "critical",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói 'bảo lãnh dự thầu'"
+          },
+          {
+            "id": "item-4",
+            "label": "ÁP LỰC TIẾN ĐỘ NGAY ĐẦU",
+            "tone": "critical",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'áp lực tiến độ'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4"
+        ]
+      }
+    },
+    {
+      "type": "watchpoint",
+      "durationSeconds": 11,
+      "narration": "Có ba mốc đáng theo dõi: ngày đóng và mở thầu 13 tháng 8, ai sẽ là nhà đầu tư trúng thầu, và liệu tiến độ giải phóng mặt bằng có đúng hạn hay không.",
+      "visualNote": "timeline: 13/8 → trúng thầu → tiến độ GPMB",
+      "chartType": "timeline",
+      "visualDsl": {
+        "layout": "timeline",
+        "conclusion": "Ba mốc này quyết định dự án có đi đúng kế hoạch hay không.",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "ĐÓNG / MỞ THẦU",
+            "value": "13/8",
+            "tone": "neutral",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói 'đóng và mở thầu'"
+          },
+          {
+            "id": "item-2",
+            "label": "AI TRÚNG THẦU?",
+            "tone": "warning",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'nhà đầu tư trúng thầu'"
+          },
+          {
+            "id": "item-3",
+            "label": "GPMB CÓ ĐÚNG HẠN?",
+            "tone": "warning",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'giải phóng mặt bằng'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "durationSeconds": 10,
+      "narration": "Một dự án đáng giá chỉ khi tiến độ và cam kết được giữ đúng. Theo dõi Góc Nhìn Đa Chiều để không bỏ lỡ những phân tích tiếp theo.",
+      "visualNote": "brand CTA",
+      "chartType": "none",
+      "visualDsl": {
+        "layout": "checklist",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "LIKE",
+            "tone": "positive",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'theo dõi'"
+          },
+          {
+            "id": "item-2",
+            "label": "FOLLOW",
+            "tone": "positive",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'Góc Nhìn Đa Chiều'"
+          },
+          {
+            "id": "item-3",
+            "label": "SHARE",
+            "tone": "positive",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'phân tích tiếp theo'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      }
+    }
+  ]
+}

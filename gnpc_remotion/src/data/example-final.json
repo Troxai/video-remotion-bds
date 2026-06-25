@@ -1,0 +1,413 @@
+{
+  "title": "Hạn chế nhà thấp tầng 20% trong TOD: Đòn bẩy đô thị nén",
+  "angle": "CO_HOI",
+  "mainThesis": "Giới hạn 20% đất thấp tầng biến TOD thành bệ đỡ tài chính cho đô thị nén quanh metro",
+  "totalDuration": 72,
+  "segments": [
+    {
+      "type": "hook",
+      "durationSeconds": 10,
+      "narration": "Con số 20% quỹ đất cho nhà thấp tầng đồng nghĩa 80% dành cho cao tầng — động thái mạnh để bơm vốn cho metro.",
+      "keyNumber": "20%",
+      "keyLabel": "NHÀ THẤP TẦNG",
+      "visualNote": "Bảng so sánh THẤP TẦNG ↔ CAO TẦNG",
+      "chartType": "comparison_table",
+      "visualDsl": {
+        "layout": "equation",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "THẤP TẦNG ↔ CAO TẦNG",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "comparison",
+            "voiceCue": "Khi nói 'THẤP TẦNG ↔ CAO TẦNG'"
+          },
+          {
+            "id": "item-2",
+            "label": "20% QUỸ ĐẤT",
+            "value": "20%",
+            "tone": "critical",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '20%'"
+          },
+          {
+            "id": "item-3",
+            "label": "80% ƯU TIÊN",
+            "value": "80%",
+            "tone": "positive",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '80%'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      },
+      "backgroundImage": "media/generated/tp-hcm-han-che-nha-thap-tang-o-khu-vuc-t-a08d1dc6af.webp",
+      "backgroundPosition": "center",
+      "audioDurationSeconds": 7.9,
+      "audioSrc": "audio/scene-1.wav"
+    },
+    {
+      "type": "context",
+      "durationSeconds": 10,
+      "narration": "TOD không phải sân chơi riêng cho nhà thấp tầng, mà là trung tâm đa chức năng cao tầng kết nối giao thông công cộng.",
+      "keyNumber": "TOD",
+      "keyLabel": "GIAO THÔNG",
+      "visualNote": "Biểu đồ orbit minh họa TOD và các chức năng",
+      "chartType": "flow_diagram",
+      "visualDsl": {
+        "layout": "orbit",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "TOD",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'TOD'"
+          },
+          {
+            "id": "item-2",
+            "label": "NHÀ CAO TẦNG",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'cao tầng'"
+          },
+          {
+            "id": "item-3",
+            "label": "TRUNG TÂM TM",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'thương mại'"
+          },
+          {
+            "id": "item-4",
+            "label": "TIỆN ÍCH",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'tiện ích'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4"
+        ]
+      },
+      "backgroundImage": "media/generated/tp-hcm-han-che-nha-thap-tang-o-khu-vuc-t-290829cdf7.jpg",
+      "backgroundPosition": "top center",
+      "audioDurationSeconds": 5.8,
+      "audioSrc": "audio/scene-2.wav"
+    },
+    {
+      "type": "facts",
+      "durationSeconds": 12,
+      "narration": "HĐND TP hạn chế nhà thấp tầng tối đa 20% tổng đất ở, đồng thời giảm 50% chỉ tiêu bãi xe và 50% chỉ tiêu hạ tầng xã hội.",
+      "keyNumber": "20%",
+      "keyLabel": "NHÀ THẤP TẦNG",
+      "visualNote": "Bar chart so sánh các tỷ lệ giới hạn",
+      "chartType": "bar_chart",
+      "visualDsl": {
+        "layout": "bars",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "NHÀ THẤP TẦNG",
+            "value": "20%",
+            "tone": "neutral",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '20%'"
+          },
+          {
+            "id": "item-2",
+            "label": "GIẢM BÃI XE",
+            "value": "50%",
+            "tone": "warning",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '50%'"
+          },
+          {
+            "id": "item-3",
+            "label": "GIẢM HẠ TẦNG",
+            "value": "50%",
+            "tone": "warning",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '50%'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      },
+      "backgroundImage": "media/generated/tp-hcm-han-che-nha-thap-tang-o-khu-vuc-t-9739a172d5.jpg",
+      "backgroundPosition": "bottom center",
+      "audioDurationSeconds": 10.5,
+      "audioSrc": "audio/scene-3.wav"
+    },
+    {
+      "type": "mechanism",
+      "durationSeconds": 12,
+      "narration": "Quy trình gồm vẽ bán kính 1 km quanh ga, tính hệ số SDĐ bình quân 1,5 lần, giới hạn 20% thấp tầng và giảm chỉ tiêu hạ tầng 50%.",
+      "keyNumber": "1 km",
+      "keyLabel": "BÁN KÍNH",
+      "visualNote": "Chevron flow 4 bước",
+      "chartType": "flow_diagram",
+      "visualDsl": {
+        "layout": "process",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "VẼ 1 KM",
+            "value": "1 km",
+            "tone": "neutral",
+            "primitive": "flow",
+            "voiceCue": "Khi nói '1 km'"
+          },
+          {
+            "id": "item-2",
+            "label": "TĂNG HS 1,5X",
+            "value": "1,5 lần",
+            "tone": "positive",
+            "primitive": "flow",
+            "voiceCue": "Khi nói '1,5 lần'"
+          },
+          {
+            "id": "item-3",
+            "label": "HẠN CHẾ 20%",
+            "value": "20%",
+            "tone": "neutral",
+            "primitive": "flow",
+            "voiceCue": "Khi nói '20%'"
+          },
+          {
+            "id": "item-4",
+            "label": "GIẢM 50% HẠ TẦNG",
+            "value": "50%",
+            "tone": "neutral",
+            "primitive": "flow",
+            "voiceCue": "Khi nói '50%'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4"
+        ]
+      },
+      "backgroundImage": "media/generated/tp-hcm-han-che-nha-thap-tang-o-khu-vuc-t-a08d1dc6af.webp",
+      "backgroundPosition": "left center",
+      "audioDurationSeconds": 10.8,
+      "audioSrc": "audio/scene-4.wav"
+    },
+    {
+      "type": "impact",
+      "durationSeconds": 8,
+      "narration": "Kết quả là hệ số sử dụng đất có thể tăng 1,5 lần, nén cao đô thị quanh ga và mở khóa nguồn thu bền vững.",
+      "keyNumber": "1,5X",
+      "keyLabel": "HỆ SỐ SDĐ",
+      "visualNote": "Statement về hệ số sử dụng đất",
+      "chartType": "big_number",
+      "visualDsl": {
+        "layout": "statement",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "TĂNG HSĐ",
+            "value": "1,5 lần",
+            "tone": "positive",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '1,5 lần'"
+          }
+        ],
+        "revealOrder": [
+          "item-1"
+        ]
+      },
+      "backgroundImage": "media/generated/tp-hcm-han-che-nha-thap-tang-o-khu-vuc-t-290829cdf7.jpg",
+      "backgroundPosition": "right center",
+      "audioDurationSeconds": 8.3,
+      "audioSrc": "audio/scene-5.wav"
+    },
+    {
+      "type": "risk",
+      "durationSeconds": 10,
+      "narration": "Dù mở khóa vốn với HSĐ tăng 1,5 lần và ưu tiên 80% cao tầng, cần lưu ý chỉ 20% đất dành cho thấp tầng và cắt giảm 50% hạ tầng xã hội có thể gây thiếu tiện ích.",
+      "keyNumber": "RỦI RO",
+      "keyLabel": "CẦN ĐỀ PHÒNG",
+      "visualNote": "Split screen lợi thế và ràng buộc",
+      "chartType": "split_screen",
+      "visualDsl": {
+        "layout": "boundary",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "HSĐ TĂNG",
+            "value": "1,5 lần",
+            "tone": "positive",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '1,5 lần'"
+          },
+          {
+            "id": "item-2",
+            "label": "ƯU TIÊN CAO TẦNG",
+            "value": "80%",
+            "tone": "positive",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '80%'"
+          },
+          {
+            "id": "item-3",
+            "label": "THẤP TẦNG",
+            "value": "20%",
+            "tone": "critical",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '20%'"
+          },
+          {
+            "id": "item-4",
+            "label": "GIẢM HẠ TẦNG",
+            "value": "50%",
+            "tone": "critical",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '50%'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4"
+        ]
+      },
+      "backgroundImage": "media/generated/tp-hcm-han-che-nha-thap-tang-o-khu-vuc-t-9739a172d5.jpg",
+      "backgroundPosition": "center",
+      "audioDurationSeconds": 12.7,
+      "audioSrc": "audio/scene-6.wav"
+    },
+    {
+      "type": "watchpoint",
+      "durationSeconds": 10,
+      "narration": "Để kiểm chứng hiệu quả, cần theo dõi tiến độ metro, hệ số sử dụng đất thực tế và mốc phê duyệt quy hoạch TOD.",
+      "keyNumber": "MỐC",
+      "keyLabel": "THEO DÕI",
+      "visualNote": "Timeline 3 mốc hành động",
+      "chartType": "timeline",
+      "visualDsl": {
+        "layout": "timeline",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "TIẾN ĐỘ METRO",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'tiến độ'"
+          },
+          {
+            "id": "item-2",
+            "label": "HSĐ THỰC TẾ",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'HSĐ'\n"
+          },
+          {
+            "id": "item-3",
+            "label": "PHÊ DUYỆT TOD",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'phê duyệt'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      },
+      "backgroundImage": "media/generated/tp-hcm-han-che-nha-thap-tang-o-khu-vuc-t-a08d1dc6af.webp",
+      "backgroundPosition": "top center",
+      "audioDurationSeconds": 8.3,
+      "audioSrc": "audio/scene-7.wav"
+    },
+    {
+      "type": "cta",
+      "durationSeconds": 8,
+      "narration": "Đón xem Góc Nhìn Đa Chiều để nhận phân tích sâu về TOD, like, follow và chia sẻ video.",
+      "keyNumber": "",
+      "keyLabel": "",
+      "visualNote": "Checklist kêu gọi LIKE/FOLLOW/SHARE",
+      "chartType": "none",
+      "visualDsl": {
+        "layout": "checklist",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "LIKE",
+            "value": "",
+            "tone": "positive",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'like kênh'"
+          },
+          {
+            "id": "item-2",
+            "label": "FOLLOW",
+            "value": "",
+            "tone": "positive",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'follow kênh'"
+          },
+          {
+            "id": "item-3",
+            "label": "SHARE",
+            "value": "",
+            "tone": "positive",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'chia sẻ'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      },
+      "backgroundImage": "media/goc-nhin-da-chieu-brand.jpg",
+      "audioDurationSeconds": 7.2,
+      "audioSrc": "audio/scene-8.wav"
+    }
+  ],
+  "suggestedHashtags": [
+    "#GocNhinDaChieu"
+  ],
+  "keywords": [
+    "TOD",
+    "NHÀ THẤP TẦNG",
+    "ĐÔ THỊ NÉN",
+    "HỆ SỐ SDĐ",
+    "QUY HOẠCH"
+  ],
+  "dataHeadline": "TP HCM giới hạn tối đa 20% nhà thấp tầng trong TOD, tập trung 80% quỹ đất cho cao tầng",
+  "heroStat": "20%",
+  "heroStatLabel": "NHÀ THẤP TẦNG"
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+rendered/
+pipeline-output/
+.env
+.DS_Store
+*.mp4
+*.zip
+*.bak
+public/media/generated/*
+!public/media/generated/.gitkeep
+**/public/media/generated/*
+!**/public/media/generated/.gitkeep

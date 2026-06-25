@@ -1,0 +1,437 @@
+{
+  "title": "Lãi suất 10% biến nhà cho thuê thành ngõ cụt",
+  "angle": "CANH_BAO",
+  "mainThesis": "Lãi vay 10-13% khiến mô hình nhà thuê không bù đắp chi phí vốn",
+  "totalDuration": 62,
+  "segments": [
+    {
+      "type": "hook",
+      "durationSeconds": 10,
+      "narration": "Lãi suất vay 10% nghe bình thường nhưng lại xô nhà cho thuê vào ngõ cụt. Chi phí lãi vay có thể đội lên hàng trăm tỷ ngay trong giai đoạn xây dựng.",
+      "keyNumber": "10%",
+      "keyLabel": "LÃI SUẤT",
+      "visualNote": "So sánh lãi suất với gánh nặng chi phí",
+      "chartType": "comparison_table",
+      "visualDsl": {
+        "layout": "equation",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "LÃI THẤP ↔ LÃI THỰC TẾ",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "comparison",
+            "voiceCue": "Khi nói 'ngõ cụt'"
+          },
+          {
+            "id": "item-2",
+            "label": "LÃI SUẤT",
+            "value": "10%",
+            "tone": "neutral",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '10%'"
+          },
+          {
+            "id": "item-3",
+            "label": "HÀNG TRĂM TỶ",
+            "value": "",
+            "tone": "warning",
+            "primitive": "popup",
+            "voiceCue": "Khi nói 'hàng trăm tỷ'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      },
+      "backgroundImage": "media/generated/khong-the-lam-nha-o-cho-thue-voi-lai-sua-0de3ed9789.jpg",
+      "backgroundPosition": "center",
+      "audioDurationSeconds": 7.2,
+      "audioSrc": "audio/scene-1.wav"
+    },
+    {
+      "type": "context",
+      "durationSeconds": 8,
+      "narration": "1 triệu lao động TP HCM cần nhà thuê, nên ai cũng nghĩ đây là mảnh đất màu mỡ. Thực chất chi phí vốn cao mới là rào cản chính.",
+      "keyNumber": "1 TRIỆU",
+      "keyLabel": "NHU CẦU",
+      "visualNote": "Minh họa nhu cầu và chi phí vốn",
+      "chartType": "flow_diagram",
+      "visualDsl": {
+        "layout": "orbit",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "NHÀ CHO THUÊ",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'nhà thuê'"
+          },
+          {
+            "id": "item-2",
+            "label": "CẦU LỚN",
+            "value": "1 triệu",
+            "tone": "positive",
+            "primitive": "card",
+            "voiceCue": "Khi nói '1 triệu'"
+          },
+          {
+            "id": "item-3",
+            "label": "CHI PHÍ CAO",
+            "value": "",
+            "tone": "critical",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'chi phí vốn cao'"
+          },
+          {
+            "id": "item-4",
+            "label": "LỢI NHUẬN THẤP",
+            "value": "",
+            "tone": "warning",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'rào cản chính'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4"
+        ]
+      },
+      "backgroundImage": "media/generated/khong-the-lam-nha-o-cho-thue-voi-lai-sua-290829cdf7.webp",
+      "backgroundPosition": "top center",
+      "audioDurationSeconds": 7.4,
+      "audioSrc": "audio/scene-2.wav"
+    },
+    {
+      "type": "facts",
+      "durationSeconds": 10,
+      "narration": "Dự án mẫu có 1.000 căn hộ, tổng vốn 1.000 tỷ và phải vay 800 tỷ mới đủ tiền. Toàn bộ giai đoạn thủ tục và xây dựng kéo dài 6-7 năm.",
+      "keyNumber": "1.000 CĂN",
+      "keyLabel": "QUY MÔ DỰ ÁN",
+      "visualNote": "Hiển thị quy mô và thời gian dự án",
+      "chartType": "timeline",
+      "visualDsl": {
+        "layout": "timeline",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "QUY MÔ",
+            "value": "1.000 căn",
+            "tone": "neutral",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '1.000 căn hộ'"
+          },
+          {
+            "id": "item-2",
+            "label": "TỔNG VỐN",
+            "value": "1.000 tỷ",
+            "tone": "neutral",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '1.000 tỷ'"
+          },
+          {
+            "id": "item-3",
+            "label": "VAY VỐN",
+            "value": "800 tỷ",
+            "tone": "neutral",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói 'vay 800 tỷ'"
+          },
+          {
+            "id": "item-4",
+            "label": "THỜI GIAN",
+            "value": "6-7 năm",
+            "tone": "neutral",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '6-7 năm'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4"
+        ]
+      },
+      "backgroundImage": "media/generated/khong-the-lam-nha-o-cho-thue-voi-lai-sua-0de3ed9789.jpg",
+      "backgroundPosition": "bottom center",
+      "audioDurationSeconds": 9,
+      "audioSrc": "audio/scene-3.wav"
+    },
+    {
+      "type": "mechanism",
+      "durationSeconds": 10,
+      "narration": "Quy trình bắt đầu từ xin phép, tiếp đến xây thô, rồi hoàn thiện trước khi cho thuê lâu dài. Trong hơn nửa thập kỷ, doanh nghiệp gần như không thấy dòng tiền dương.",
+      "keyNumber": "6-7 NĂM",
+      "keyLabel": "QUY TRÌNH",
+      "visualNote": "Sơ đồ các bước phát triển dự án",
+      "chartType": "flow_diagram",
+      "visualDsl": {
+        "layout": "process",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "XIN PHÉP",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "flow",
+            "voiceCue": "Khi nói 'xin phép'"
+          },
+          {
+            "id": "item-2",
+            "label": "XÂY THÔ",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "flow",
+            "voiceCue": "Khi nói 'xây thô'"
+          },
+          {
+            "id": "item-3",
+            "label": "HOÀN THIỆN",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "flow",
+            "voiceCue": "Khi nói 'hoàn thiện'"
+          },
+          {
+            "id": "item-4",
+            "label": "CHO THUÊ",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "flow",
+            "voiceCue": "Khi nói 'cho thuê'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4"
+        ]
+      },
+      "backgroundImage": "media/generated/khong-the-lam-nha-o-cho-thue-voi-lai-sua-290829cdf7.webp",
+      "backgroundPosition": "left center",
+      "audioDurationSeconds": 7.6,
+      "audioSrc": "audio/scene-4.wav"
+    },
+    {
+      "type": "impact",
+      "durationSeconds": 10,
+      "narration": "Nhờ hỗ trợ thành phố, lãi vay thực tế có thể xuống gần 0-1%. Nhưng hạn mức chỉ 200 tỷ và thời gian hỗ trợ chỉ 7 năm vẫn bó hẹp dự án.",
+      "keyNumber": "0-1%",
+      "keyLabel": "LÃI SAU HỖ TRỢ",
+      "visualNote": "Hiệu quả hỗ trợ lãi suất và giới hạn",
+      "chartType": "big_number",
+      "visualDsl": {
+        "layout": "radial",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "LÃI THẤP",
+            "value": "0-1%",
+            "tone": "positive",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '0-1%'"
+          },
+          {
+            "id": "item-2",
+            "label": "HẠN MỨC",
+            "value": "200 tỷ",
+            "tone": "warning",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '200 tỷ'"
+          },
+          {
+            "id": "item-3",
+            "label": "THỜI GIAN",
+            "value": "7 năm",
+            "tone": "warning",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '7 năm'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      },
+      "backgroundImage": "media/generated/khong-the-lam-nha-o-cho-thue-voi-lai-sua-0de3ed9789.jpg",
+      "backgroundPosition": "right center",
+      "audioDurationSeconds": 9.5,
+      "audioSrc": "audio/scene-5.wav"
+    },
+    {
+      "type": "risk",
+      "durationSeconds": 10,
+      "narration": "Dù lãi suất ưu đãi, thủ tục đầu tư rườm rà và yêu cầu vốn đối ứng chặn đứng nhiều doanh nghiệp nhỏ. Nguy cơ vướng điều kiện sở hữu vốn trong nước cũng không thể bỏ qua.",
+      "keyNumber": "THỦ TỤC",
+      "keyLabel": "RÀO CẢN",
+      "visualNote": "So sánh lợi thế và rủi ro",
+      "chartType": "split_screen",
+      "visualDsl": {
+        "layout": "boundary",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "HỖ TRỢ LÃI SUẤT",
+            "value": "",
+            "tone": "positive",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'lãi suất ưu đãi'"
+          },
+          {
+            "id": "item-2",
+            "label": "THỦ TỤC RƯỜM RÀ",
+            "value": "",
+            "tone": "critical",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'thủ tục đầu tư rườm rà'"
+          },
+          {
+            "id": "item-3",
+            "label": "VỐN ĐỐI ỨNG",
+            "value": "",
+            "tone": "critical",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'vốn đối ứng'"
+          },
+          {
+            "id": "item-4",
+            "label": "ĐIỀU KIỆN VỐN",
+            "value": "",
+            "tone": "critical",
+            "primitive": "card",
+            "voiceCue": "Khi nói 'sở hữu vốn trong nước'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4"
+        ]
+      },
+      "backgroundImage": "media/generated/khong-the-lam-nha-o-cho-thue-voi-lai-sua-290829cdf7.webp",
+      "backgroundPosition": "center",
+      "audioDurationSeconds": 9.1,
+      "audioSrc": "audio/scene-6.wav"
+    },
+    {
+      "type": "watchpoint",
+      "durationSeconds": 10,
+      "narration": "Theo dõi đề xuất tăng hạn mức ưu đãi lên 300 tỷ và kéo dài hỗ trợ đến 10 năm. Đồng thời giám sát tiến độ cải cách thủ tục đất đai cho thuê.",
+      "keyNumber": "300 TỶ",
+      "keyLabel": "HẠN MỨC MỚI",
+      "visualNote": "Mốc đề xuất và cải cách cần theo dõi",
+      "chartType": "timeline",
+      "visualDsl": {
+        "layout": "timeline",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "HẠN MỨC 300 TỶ",
+            "value": "300 tỷ",
+            "tone": "neutral",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '300 tỷ'"
+          },
+          {
+            "id": "item-2",
+            "label": "HỖ TRỢ 10 NĂM",
+            "value": "10 năm",
+            "tone": "neutral",
+            "primitive": "big_number",
+            "voiceCue": "Khi nói '10 năm'"
+          },
+          {
+            "id": "item-3",
+            "label": "CẢI CÁCH THỦ TỤC",
+            "value": "",
+            "tone": "neutral",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'cải cách thủ tục'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      },
+      "backgroundImage": "media/generated/khong-the-lam-nha-o-cho-thue-voi-lai-sua-0de3ed9789.jpg",
+      "backgroundPosition": "top center",
+      "audioDurationSeconds": 7.7,
+      "audioSrc": "audio/scene-7.wav"
+    },
+    {
+      "type": "cta",
+      "durationSeconds": 8,
+      "narration": "Góc Nhìn Đa Chiều — Like, Follow và Share để không bỏ lỡ phân tích sâu.",
+      "visualNote": "Kêu gọi tương tác",
+      "chartType": "none",
+      "visualDsl": {
+        "layout": "checklist",
+        "conclusion": "",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "THÍCH",
+            "value": "",
+            "tone": "positive",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'Like'"
+          },
+          {
+            "id": "item-2",
+            "label": "THEO DÕI",
+            "value": "",
+            "tone": "positive",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'Follow'"
+          },
+          {
+            "id": "item-3",
+            "label": "CHIA SẺ",
+            "value": "",
+            "tone": "positive",
+            "primitive": "icon",
+            "voiceCue": "Khi nói 'Share'"
+          }
+        ],
+        "revealOrder": [
+          "item-1",
+          "item-2",
+          "item-3"
+        ]
+      },
+      "backgroundImage": "media/goc-nhin-da-chieu-brand.jpg",
+      "audioDurationSeconds": 4.3,
+      "audioSrc": "audio/scene-8.wav"
+    }
+  ],
+  "suggestedHashtags": [
+    "#GocNhinDaChieu"
+  ],
+  "keywords": [
+    "NHÀ CHO THUÊ",
+    "LÃI SUẤT",
+    "CHI PHÍ VỐN",
+    "TÍN DỤNG"
+  ],
+  "dataHeadline": "Dự án 1.000 căn thuê vay 800 tỷ, lãi 10% kéo chi phí lãi vay lên hàng trăm tỷ",
+  "heroStat": "10%",
+  "heroStatLabel": "LÃI SUẤT"
+}

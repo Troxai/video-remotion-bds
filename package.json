@@ -1,0 +1,32 @@
+{
+  "name": "video-remotion-bds",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pipeline link báo → GPT → TTS → Remotion video BĐS",
+  "scripts": {
+    "pipeline": "tsx pipeline/index.ts",
+    "scrape": "tsx pipeline/scrape.ts",
+    "gpt": "tsx pipeline/gpt.ts",
+    "tts": "tsx pipeline/tts.ts",
+    "render": "tsx pipeline/render.ts",
+    "preview": "npx remotion preview src/index.tsx",
+    "build": "npx remotion render"
+  },
+  "dependencies": {
+    "@remotion/tailwind-v4": "^4.0.481",
+    "openai": "^4.70.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.481",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "^4.0.481",
+    "@remotion/cli": "^4.0.481",
+    "@remotion/renderer": "^4.0.481",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
